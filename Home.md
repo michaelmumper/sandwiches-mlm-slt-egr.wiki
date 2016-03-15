@@ -1,4 +1,4 @@
-bread, filling, condiments labels
+labels: bread, filling, condiments 
 bread: radio buttons
 filling: radio buttons
 condiments: check boxes
